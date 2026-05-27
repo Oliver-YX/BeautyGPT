@@ -1,0 +1,14 @@
+# model_name_or_path: Qwen/Qwen3-VL-8B-Instruct
+# model_name_or_path:  models/beautygpt_Step1_Qwen3
+# model_name_or_path:  models/beautygpt_Step2_E_Qwen3
+model_name_or_path:  models/beautygpt_Step2_CE_Qwen3
+template: qwen3_vl # mllama
+
+infer_backend: huggingface  # choices: [huggingface, vllm]
+# quantization_method: bitsandbytes
+# quantization_bit: 8
+
+temperature: 0.15       
+top_p: 0.5             
+max_new_tokens: 1024     
+do_sample: true         

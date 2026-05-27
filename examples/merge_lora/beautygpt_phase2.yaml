@@ -1,0 +1,14 @@
+### =========================
+### Export merged model after Stage 2
+### =========================
+
+model_name_or_path: saves/BeautyGPT/stage1_domain_merged
+adapter_name_or_path: saves/BeautyGPT/stage2_core_lora/checkpoint-1500
+template: qwen3_vl
+
+finetuning_type: lora
+export_dir: saves/BeautyGPT/stage2_core_merged
+export_size: 5
+export_device: cpu
+export_legacy_format: false
+
